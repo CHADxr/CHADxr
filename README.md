@@ -67,23 +67,6 @@
 
 ---
 
-### 🧠 Fun Facts
-
-- 🌙 **Latecoder** — best architectures and bug fixes happen after midnight
-- 🤖 I enjoy turning raw transcripts, data, and workflows into intelligent LLM & RAG pipelines
-- ⚡ Always pushing boundaries to build something **scalable, reliable & meaningful**
-
----
-
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=CHADxr&theme=radical" alt="GitHub Streak" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CHADxr&layout=compact&theme=radical" alt="Most Used Languages" height="170" />
-</p>
-
----
-
 ### 🧩 LeetCode Streak
 
 <p align="center">
