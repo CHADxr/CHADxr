@@ -74,7 +74,11 @@
     <img src="https://leetcard.jacoblin.cool/CHADxx?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats" />
   </a>
 </p>
+### 📈 GitHub Stats
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CHADxr&layout=compact&theme=radical" alt="Most Used Languages" height="170" />
+</p>
 ---
 
 ### 🌐 Connect with Me
